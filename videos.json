@@ -1,0 +1,546 @@
+{
+  "name": "kat-video-loops",
+  "baseUrl": "https://raw.githubusercontent.com/zuizui46/gbm/main/",
+  "videos": [
+    {
+      "id": "commons-a9537d4ffa",
+      "title": "Ruộng lúa đung đưa trong gió",
+      "file": "videos/commons-a9537d4ffa.mp4",
+      "thumb": "videos/commons-a9537d4ffa.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "villages",
+      "tags": [
+        "folk",
+        "villages"
+      ],
+      "author": "USDAgov",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0022-Rice_Harvesting.webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-5bfd480afb",
+      "title": "Cánh đồng chín dưới mây",
+      "file": "videos/commons-5bfd480afb.mp4",
+      "thumb": "videos/commons-5bfd480afb.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "villages",
+      "tags": [
+        "folk",
+        "villages"
+      ],
+      "author": "USDAgov",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0042-Rice_Harvesting.webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-26b8d1e8da",
+      "title": "Đồng quê trời xanh",
+      "file": "videos/commons-26b8d1e8da.mp4",
+      "thumb": "videos/commons-26b8d1e8da.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 9.0,
+      "collection": "villages",
+      "tags": [
+        "folk",
+        "villages"
+      ],
+      "author": "USDAgov",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:20200724-NRCS-LSC-0029-Rice_Harvesting.webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-5c6cf9cc63",
+      "title": "Mây chiều",
+      "file": "videos/commons-5c6cf9cc63.mp4",
+      "thumb": "videos/commons-5c6cf9cc63.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "sunsets",
+      "tags": [
+        "lyrical",
+        "sunsets"
+      ],
+      "author": "Rubbish computer",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Altocumulus_in_sunset_Galley_Common_2_Jan_2022.webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-c04a201cfe",
+      "title": "Hoàng hôn trôi nhanh",
+      "file": "videos/commons-c04a201cfe.mp4",
+      "thumb": "videos/commons-c04a201cfe.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "sunsets",
+      "tags": [
+        "lyrical",
+        "sunsets"
+      ],
+      "author": "NutzerAusBerlin",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Time-lapse_sunset_Berlin_Brandenburg_Airport.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-41e91026d4",
+      "title": "Sau hoàng hôn bên hồ",
+      "file": "videos/commons-41e91026d4.mp4",
+      "thumb": "videos/commons-41e91026d4.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "sunsets",
+      "tags": [
+        "lyrical",
+        "sunsets"
+      ],
+      "author": "Extemporalist",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:After_Sunset_on_the_Sandbar_at_the_Mouth_of_Mission_Creek.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-c2878b54d8",
+      "title": "Phố xưa, phim đen trắng",
+      "file": "videos/commons-c2878b54d8.mp4",
+      "thumb": "videos/commons-c2878b54d8.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "vintage",
+      "tags": [
+        "golden",
+        "vintage"
+      ],
+      "author": "Charles Moisson",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Moscou,_Rue_Tverska%C3%AFa_-_Film_1896.webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-3d36aa6a95",
+      "title": "Chợ xưa, phim đen trắng",
+      "file": "videos/commons-3d36aa6a95.mp4",
+      "thumb": "videos/commons-3d36aa6a95.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "vintage",
+      "tags": [
+        "golden",
+        "vintage"
+      ],
+      "author": "Alexandre Promio",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fort_de_France_le_march%C3%A9_-_Film_1902.webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-d55c797d49",
+      "title": "Mưa trên ô kính đêm",
+      "file": "videos/commons-d55c797d49.mp4",
+      "thumb": "videos/commons-d55c797d49.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "rain",
+      "tags": [
+        "ballad",
+        "rain"
+      ],
+      "author": "slavikfi (Vjatseslav Robtsenkov)",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Raindrops_against_the_window_in_the_night_city,_Las_Palmas.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-5deea40db3",
+      "title": "Mưa rơi trên mái",
+      "file": "videos/commons-5deea40db3.mp4",
+      "thumb": "videos/commons-5deea40db3.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "rain",
+      "tags": [
+        "ballad",
+        "rain"
+      ],
+      "author": "Abraham",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:20240616_Raindrops_roof_basilica_Panewniki.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-1f292b707f",
+      "title": "Mưa ngoài phố",
+      "file": "videos/commons-1f292b707f.mp4",
+      "thumb": "videos/commons-1f292b707f.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "rain",
+      "tags": [
+        "ballad",
+        "rain"
+      ],
+      "author": "Ата",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Rain_in_Rivne_1.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-9c98993293",
+      "title": "Đèn sân khấu, khán giả",
+      "file": "videos/commons-9c98993293.mp4",
+      "thumb": "videos/commons-9c98993293.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 10.0,
+      "collection": "music",
+      "tags": [
+        "rock",
+        "music"
+      ],
+      "author": "Benoît Prieur",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fin_concert_Pixies_Lyon_2016_et_coussins_volants.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-340727f33a",
+      "title": "Phố xá lên đèn",
+      "file": "videos/commons-340727f33a.mp4",
+      "thumb": "videos/commons-340727f33a.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 9.7,
+      "collection": "city",
+      "tags": [
+        "pop",
+        "city"
+      ],
+      "author": "LarsMueller",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Berlin_Bundesautobahn_100_2026-03-25_mov03.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-8d36128e31",
+      "title": "Mây trôi trên hẻm núi",
+      "file": "videos/commons-8d36128e31.mp4",
+      "thumb": "videos/commons-8d36128e31.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "city",
+      "tags": [
+        "pop",
+        "city"
+      ],
+      "author": "Grand Canyon NPS",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Nat_Park-_Time-lapse_Video_from_Yaki_Point_(8931531533).webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-37a3eb1295",
+      "title": "Cực quang",
+      "file": "videos/commons-37a3eb1295.mp4",
+      "thumb": "videos/commons-37a3eb1295.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "festivals",
+      "tags": [
+        "edm",
+        "festivals"
+      ],
+      "author": "NASA's Scientific Visualization Studio - Amentum Services, Inc./Mike Toillion",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Alaskan_Aurora_Time_Lapse_(SVS15077).webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-2922b169af",
+      "title": "Bầu trời sao",
+      "file": "videos/commons-2922b169af.mp4",
+      "thumb": "videos/commons-2922b169af.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 8.2,
+      "collection": "festivals",
+      "tags": [
+        "edm",
+        "festivals"
+      ],
+      "author": "Joshua Tree National Park",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Night_Sky_Timelapse_(30549248476).webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-4a42fe39b8",
+      "title": "Mây trôi chậm",
+      "file": "videos/commons-4a42fe39b8.mp4",
+      "thumb": "videos/commons-4a42fe39b8.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "cozy",
+      "tags": [
+        "lofi",
+        "cozy"
+      ],
+      "author": "Extemporalist",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Timelapse_of_Clouds_over_Bellevue_Canyon.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-b2707fe088",
+      "title": "Tuyết rơi trong rừng",
+      "file": "videos/commons-b2707fe088.mp4",
+      "thumb": "videos/commons-b2707fe088.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "cozy",
+      "tags": [
+        "lofi",
+        "cozy"
+      ],
+      "author": "Peter Cooper Jr.",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Snow_falling_in_Charlton_MA_2025-12-14.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-46be3c3690",
+      "title": "Mặt hồ yên ả",
+      "file": "videos/commons-46be3c3690.mp4",
+      "thumb": "videos/commons-46be3c3690.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "cozy",
+      "tags": [
+        "lofi",
+        "cozy"
+      ],
+      "author": "BLM Oregon &amp; Washington",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_life_of_Panther_Pond_(33683452742).webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-93beb258b0",
+      "title": "Đường cao tốc chiều tối",
+      "file": "videos/commons-93beb258b0.mp4",
+      "thumb": "videos/commons-93beb258b0.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "streets",
+      "tags": [
+        "rap",
+        "streets"
+      ],
+      "author": "LarsMueller",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Berlin_Bundesautobahn_100_2026-03-25_mov04.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-287dad7034",
+      "title": "Xe buýt đêm",
+      "file": "videos/commons-287dad7034.mp4",
+      "thumb": "videos/commons-287dad7034.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "streets",
+      "tags": [
+        "rap",
+        "streets"
+      ],
+      "author": "Jidanni",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:20240315%E8%B1%90%E5%8E%9F%E5%AE%A2%E9%81%8B270%E4%B8%AD%E8%88%88%E5%B6%BA%E4%B8%8B%E5%9D%A1.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-dc04bc4609",
+      "title": "Thác nước trong rừng",
+      "file": "videos/commons-dc04bc4609.mp4",
+      "thumb": "videos/commons-dc04bc4609.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "nature",
+      "tags": [
+        "acoustic",
+        "nature"
+      ],
+      "author": "Forest Service - Northern Region",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Waterfall_on_Falls_Creek,_south_of_Augusta,_Montana_(52974925584).webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-5c50d5c6f6",
+      "title": "Cây cô đơn lúc chạng vạng",
+      "file": "videos/commons-5c50d5c6f6.mp4",
+      "thumb": "videos/commons-5c50d5c6f6.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 11.1,
+      "collection": "nature",
+      "tags": [
+        "acoustic",
+        "nature"
+      ],
+      "author": "BLM Oregon &amp; Washington",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Lost_Forest_Research_Natural_Area_(44359678475).webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-a80cf21942",
+      "title": "Tán cây, trời xanh",
+      "file": "videos/commons-a80cf21942.mp4",
+      "thumb": "videos/commons-a80cf21942.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 7.3,
+      "collection": "kids",
+      "tags": [
+        "kids",
+        "kids"
+      ],
+      "author": "Taurus Media Technik",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Video_Codec_Test_blue_sky_1080p25.y4m.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-63c09dcdcd",
+      "title": "Mây bay",
+      "file": "videos/commons-63c09dcdcd.mp4",
+      "thumb": "videos/commons-63c09dcdcd.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "kids",
+      "tags": [
+        "kids",
+        "kids"
+      ],
+      "author": "Extemporalist",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Winter_Timelapse_of_Clouds_Roiling_over_Rimrock_on_Okanagan_Mountain.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-167c326a7c",
+      "title": "Mặt nước gợn sóng",
+      "file": "videos/commons-167c326a7c.mp4",
+      "thumb": "videos/commons-167c326a7c.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "ocean",
+      "tags": [
+        "relax",
+        "ocean"
+      ],
+      "author": "BLM Oregon &amp; Washington",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fish_Lake_(32960058145).webm",
+      "license": "Public domain"
+    },
+    {
+      "id": "commons-e313c7107b",
+      "title": "Thác nhỏ",
+      "file": "videos/commons-e313c7107b.mp4",
+      "thumb": "videos/commons-e313c7107b.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "ocean",
+      "tags": [
+        "relax",
+        "ocean"
+      ],
+      "author": "Psypherium",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Delaneys_Falls.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-d5ef269101",
+      "title": "Pháo hoa",
+      "file": "videos/commons-d5ef269101.mp4",
+      "thumb": "videos/commons-d5ef269101.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "celebrations",
+      "tags": [
+        "festive",
+        "celebrations"
+      ],
+      "author": "Yoshi Canopus",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kamakura_underwater_fireworks_2.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-efbd843462",
+      "title": "Pháo hoa giao thừa",
+      "file": "videos/commons-efbd843462.mp4",
+      "thumb": "videos/commons-efbd843462.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "celebrations",
+      "tags": [
+        "festive",
+        "celebrations"
+      ],
+      "author": "Leonhard Lenz",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Berlin-Mitte_from_Drachenberg_during_new_year_celebration_2023_01.webm",
+      "license": "CC0"
+    },
+    {
+      "id": "commons-28c43dc4f4",
+      "title": "Đèn lồng",
+      "file": "videos/commons-28c43dc4f4.mp4",
+      "thumb": "videos/commons-28c43dc4f4.jpg",
+      "width": 1920,
+      "height": 1080,
+      "durationSec": 12.0,
+      "collection": "celebrations",
+      "tags": [
+        "festive",
+        "celebrations"
+      ],
+      "author": "U.S. Navy video by Petty Officer 2nd Class Grant Gorzocoski",
+      "source": "wikimedia-commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:1000_Lanterns_Festival_(Emukae_Sentourou)_(975183).webm",
+      "license": "Public domain"
+    }
+  ]
+}
